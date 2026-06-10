@@ -1,0 +1,6 @@
+@CurrencyExchange.API_HostAddress = http://localhost:5220
+
+GET {{CurrencyExchange.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
